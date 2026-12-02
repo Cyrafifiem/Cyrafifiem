@@ -43,5 +43,5 @@
 </div>
 
 <p align="center">
-  <img src="./cyrafiem_wings_stars.gif" width="250">
+  <img src="./cyrafiem_wings_stars_black_folded.gif" width="250">
 </p>
