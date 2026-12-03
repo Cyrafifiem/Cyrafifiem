@@ -1,4 +1,7 @@
 <div align="center">
+  <img src="./cyrafiem_banner_cyan.png" width="100%">
+</div>
+<div align="center">
 
 ︶︶ ᛝ **Cyrafiem** `` ໑
 
