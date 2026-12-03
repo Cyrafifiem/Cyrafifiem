@@ -46,6 +46,4 @@
 </div>
 https://cyrafifiem.github.io/friends/
 <p align="center">
-<div align="center">
-  <img src="./cyrafiem_banner_cyan.png" width="100%">
-</div>
+🔗 TOP FRIENDS  ! 
