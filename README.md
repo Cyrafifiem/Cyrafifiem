@@ -46,6 +46,6 @@
 </div>
 https://cyrafifiem.github.io/friends/
 <p align="center">
-  <img src="./
-cyrafiem_wings_stars_black_folded.gif" width="250">
-</p>
+<div align="center">
+  <img src="./cyrafiem_banner_cyan.png" width="100%">
+</div>
