@@ -47,7 +47,5 @@
 https://cyrafifiem.github.io/friends/
 <p align="center">
   <img src="./
-
-
 cyrafiem_wings_stars_black_folded.gif" width="250">
 </p>
